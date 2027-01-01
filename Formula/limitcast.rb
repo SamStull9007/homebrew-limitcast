@@ -1,8 +1,8 @@
 class Limitcast < Formula
   desc "Forecast, guard and stretch your Claude Code and Codex usage limits"
   homepage "https://limitcast.dev"
-  url "https://github.com/SamStull9007/limitcast/releases/download/v0.26.8/limitcast-0.26.8.tgz"
-  sha256 "8e6934df6c8a7bf9add0f138167f54232d7124d0d8d00f648e6a08f679589a34"
+  url "https://github.com/SamStull9007/limitcast/releases/download/v0.26.9/limitcast-0.26.9.tgz"
+  sha256 "7c1ba3c349d3db7b3890a935eeb3b3cd2be23757e778693486037288071fe69a"
   license "MIT"
 
   depends_on "node"
